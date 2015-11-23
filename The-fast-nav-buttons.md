@@ -10,3 +10,7 @@ It also displays (if one exists) a subform at the bottom of the left hand menu t
 **"New"**: the new button is enabled on all levels. It always opens a popup form that contains all the required fields for the new record. If the new record requires foreign key values and those have already been set in higher levels of Fast Nav, then the fields will automatically be filled in on the "new" forms. If not, the user will need to select them in order to create the record. 
 
 One reason for interposing a popup for all new records is to deal with the problem of "required" fields. The popup form should contain all the "required" fields for the record it is creating and not create the new record if they are not filled in. This means that the full record always has the required fields filled in and does not required complicated logic to make sure the user does not leave them empty. 
+
+**"Print"**: the print button is enabled only when its level has a record selected in the drop down. This implies that all record types will have a default hard copy report that they can "print". If other reports can be printed for a given record type, the print buttons for those reports should be placed on the "buttons" subform for that record type.
+
+**"Clear"**: the clear button is enabled only when its level has a record selected. When clicked it will clear that level and then clear any dependent levels as well. This will reset the right had subform to the opening subform which displays no record.
