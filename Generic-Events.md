@@ -20,3 +20,5 @@ In this case on_open looks like this:
     >50      Call Application.Run(sub_name, frm)
     >60    End If
     >End Function
+
+An event registry table is maintained so that every event property on every form and control does not have to call its generic event.
