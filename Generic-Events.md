@@ -5,6 +5,7 @@ For example, the On Open event in the property sheet for the Fast Nav form has t
 The generic event functions are in the "events" module.
 
 In this case on_open looks like this:
+
     >Public Function on_open(frm As Form)
     >' this function should be written into the event property of any form that wants to call on open events              
     >' first run the functions that should be run when ALL forms open
