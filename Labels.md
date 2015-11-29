@@ -8,8 +8,8 @@ The numeric counts can be generated because the queries that are the rowsources 
 
 There are 2 functions that deal with labels:
 
-FN_get_label(level_index As Integer) returns the label for a given level of the Fast Nav as a string
+**FN_get_label**(level_index As Integer) returns the label for a given level of the Fast Nav as a string
 
 and
 
-FN_set_all_labels(frm As Form) loops over all the levels in Fast Nav and sets the label (and count) for each of them.
+**FN_set_all_labels**(frm As Form) loops over all the levels in Fast Nav and sets the label (and count) for each of them.
