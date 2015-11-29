@@ -1,0 +1,1 @@
+The clear all button resets all the levels back to being empty. This is the way the form opens if the configuration is not set to remember the level values when the application is closed. Other wise those levels values are restored when the application is reopened.
